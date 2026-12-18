@@ -4,9 +4,9 @@
 
 Na een korte blik op hun immense lijst uit de gevangenis van Leuven beseffen de juniors dat alle verdachte gevangenen persoonlijk gaan ondervragen veel te veel moeite kost. Ze nemen de eerste trein terug naar het kantoor van Cegeka en trekken opnieuw naar de **serverruimte** om daar verder naar aanwijzingen te speuren.
 
-Er is alleen één probleem: de deur van de serverruimte zit op slot met een cijfercode. De juniors hadden het wachtwoord voor alle zekerheid op een gele Post-it naast de deur geplakt, maar een voorbijlopende **senior** heeft die meteen weggehaald (*"Security first, jongens!"*).
+Er is alleen één probleem: de deur van de serverruimte zit op slot met een cijfercode. De juniors hadden het wachtwoord voor alle zekerheid op een Post-it naast de deur geplakt, maar een voorbijlopende **senior** heeft die meteen weggehaald.
 
-Gelukkig zijn de juniors niet voor één gat te vangen. Toen ze de code eerder zagen, was hen al een aantal opvallende patronen opgevallen, die ze als back-up op een kladblaadje hadden genoteerd:
+Gelukkig zijn de juniors niet zo makkelijk te stoppen. Toen ze de code eerder zagen, was hen al een aantal opvallende patronen opgevallen, die ze als back-up op een kladblaadje hadden genoteerd:
 
 - Het wachtwoord is een getal van **zes cijfers**.
 - De waarde ligt binnen het bereik dat in je puzzelinput staat (grenzen inbegrepen).
